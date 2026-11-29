@@ -26,14 +26,14 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [sozercan/helio](https://github.com/sozercan/helio) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS (today)
-- [sozercan/ayna](https://github.com/sozercan/ayna) - 🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI (today)
-- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (1 day ago)
-- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (1 day ago)
-- [orka-agents/orka-workspace](https://github.com/orka-agents/orka-workspace) (2 days ago)
-- [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (2 days ago)
-- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (3 days ago)
-- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (3 days ago)
+- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (today)
+- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (today)
+- [sozercan/helio](https://github.com/sozercan/helio) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS (1 day ago)
+- [sozercan/ayna](https://github.com/sozercan/ayna) - 🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI (1 day ago)
+- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (2 days ago)
+- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (2 days ago)
+- [orka-agents/orka-workspace](https://github.com/orka-agents/orka-workspace) (3 days ago)
+- [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (3 days ago)
 - [ai-runway/airunway](https://github.com/ai-runway/airunway) - ✈️ Kubernetes-native platform for deploying and managing AI inference across multiple providers (3 weeks ago)
 - [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) - 🧵 CLI tool for directly patching container images! (3 weeks ago)
 - [orka-agents/orka-eval-fixtures](https://github.com/orka-agents/orka-eval-fixtures) (3 weeks ago)
@@ -42,21 +42,21 @@
 
 #### 🔨 My recent Pull Requests
 
-- [feat(security): add variant-hunt investigations and finding rule distillation](https://github.com/orka-agents/orka/pull/1441) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
-- [feat(security): add scoutAgentRef tiering, blast-radius slice tagging, and invariant/desync audit lenses](https://github.com/orka-agents/orka/pull/1440) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
-- [ci: record linked SDK, package real UI test assets, and tighten UI tests](https://github.com/sozercan/kaset/pull/635) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [test: restore AI suites and isolate unit tests](https://github.com/sozercan/kaset/pull/634) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [fix(ui): wire playlist refinement removals, extension readiness, and cookie-observed sign-in](https://github.com/sozercan/kaset/pull/633) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [fix(youtube): confirm recovery seeks, pixel-align surface, and preserve paging cursors](https://github.com/sozercan/kaset/pull/632) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [fix(equalizer): publish filter and render parameters atomically](https://github.com/sozercan/kaset/pull/631) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [fix(api): skip unstable cache keys, remove unused duplicate param, and harden parsers](https://github.com/sozercan/kaset/pull/630) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [fix(api-explorer): harden cookie boundaries, redaction, and account probes](https://github.com/sozercan/kaset/pull/629) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [feat(security): add SARIF export, severity gate, dismissal feedback, and precision/recall eval](https://github.com/orka-agents/orka/pull/1439) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
+- [fix(tests): await cookie backup before requiring it](https://github.com/sozercan/kaset/pull/641) on [sozercan/kaset](https://github.com/sozercan/kaset) (1 day ago)
+- [feat(gemini): add model discovery, thought parts, extended usage, thinkingBudget, and SSE keepalives](https://github.com/sozercan/vekil/pull/489) on [sozercan/vekil](https://github.com/sozercan/vekil) (1 day ago)
+- [feat(proxy): back Gemini googleSearch with Copilot web search MCP](https://github.com/sozercan/vekil/pull/488) on [sozercan/vekil](https://github.com/sozercan/vekil) (1 day ago)
+- [fix: keep back swipe working and avoid No Post Selected on back navigation](https://github.com/sozercan/helio/pull/86) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [fix(proxy): support or degrade unsupported Gemini parts and config fields](https://github.com/sozercan/vekil/pull/487) on [sozercan/vekil](https://github.com/sozercan/vekil) (1 day ago)
+- [feat(security): add variant-hunt investigations and finding rule distillation](https://github.com/orka-agents/orka/pull/1441) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
+- [feat(security): add scoutAgentRef tiering, blast-radius slice tagging, and invariant/desync audit lenses](https://github.com/orka-agents/orka/pull/1440) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
+- [ci: record linked SDK, package real UI test assets, and tighten UI tests](https://github.com/sozercan/kaset/pull/635) on [sozercan/kaset](https://github.com/sozercan/kaset) (1 day ago)
+- [test: restore AI suites and isolate unit tests](https://github.com/sozercan/kaset/pull/634) on [sozercan/kaset](https://github.com/sozercan/kaset) (1 day ago)
+- [fix(ui): wire playlist refinement removals, extension readiness, and cookie-observed sign-in](https://github.com/sozercan/kaset/pull/633) on [sozercan/kaset](https://github.com/sozercan/kaset) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [orka-agents/orka](https://github.com/orka-agents/orka) ([v0.4.0](https://github.com/orka-agents/orka/releases/tag/v0.4.0), 3 days ago) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes
-- [sozercan/vekil](https://github.com/sozercan/vekil) ([v0.16.0](https://github.com/sozercan/vekil/releases/tag/v0.16.0), 4 days ago) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers
+- [orka-agents/orka](https://github.com/orka-agents/orka) ([v0.4.0](https://github.com/orka-agents/orka/releases/tag/v0.4.0), 4 days ago) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes
+- [sozercan/vekil](https://github.com/sozercan/vekil) ([v0.16.0](https://github.com/sozercan/vekil/releases/tag/v0.16.0), 5 days ago) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers
 - [sozercan/arin](https://github.com/sozercan/arin) ([v0.3.0](https://github.com/sozercan/arin/releases/tag/v0.3.0), 1 week ago) - 💾 Agentic disk cleaner for developer Macs
 - [sozercan/helio](https://github.com/sozercan/helio) ([v0.1.0](https://github.com/sozercan/helio/releases/tag/v0.1.0), 3 weeks ago) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS
 - [sozercan/a365cli](https://github.com/sozercan/a365cli) ([v0.3.4](https://github.com/sozercan/a365cli/releases/tag/v0.3.4), 3 weeks ago) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365
@@ -67,16 +67,16 @@
 
 #### ⭐ Recent Stars
 
-- [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. (1 day ago)
-- [mh-mobile/RoamRun](https://github.com/mh-mobile/RoamRun) - Run and debug your iPhone from Xcode wherever it is — keeps wireless debugging working over Tailscale when the iPhone is on another network. (1 day ago)
-- [Re13orn/IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery. (1 day ago)
-- [gabrielkoerich/git-cow](https://github.com/gabrielkoerich/git-cow) - Git worktrees that share files through copy-on-write clones (APFS, XFS, btrfs). A git subcommand and a Rust crate (2 days ago)
-- [whitecircle/halo](https://github.com/whitecircle/halo) - Halo is an open-source framework built by White Circle for training large language and multimodal models (3 days ago)
-- [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - An (experimental) CLI for the Gemini API (4 days ago)
-- [anthropics/formal-math](https://github.com/anthropics/formal-math) (4 days ago)
-- [shirudo-dev/shirudo](https://github.com/shirudo-dev/shirudo) - eBPF-based security platform (4 days ago)
-- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) - XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux) (5 days ago)
-- [markrussinovich/agent-session-insights](https://github.com/markrussinovich/agent-session-insights) - Evidence-linked reports, insights, cost analysis, and offline replays of coding-agent sessions. (5 days ago)
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) - Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (1 day ago)
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (1 day ago)
+- [google/skills](https://github.com/google/skills) - Agent Skills for Google products and technologies (1 day ago)
+- [kido-sh/kido](https://github.com/kido-sh/kido) - Fast, lightweight macOS micro-VMs on Apple Silicon and ARM64 Linux (1 day ago)
+- [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. (2 days ago)
+- [mh-mobile/RoamRun](https://github.com/mh-mobile/RoamRun) - Run and debug your iPhone from Xcode wherever it is — keeps wireless debugging working over Tailscale when the iPhone is on another network. (2 days ago)
+- [Re13orn/IPA-Decrypt](https://github.com/Re13orn/IPA-Decrypt) - Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery. (2 days ago)
+- [gabrielkoerich/git-cow](https://github.com/gabrielkoerich/git-cow) - Git worktrees that share files through copy-on-write clones (APFS, XFS, btrfs). A git subcommand and a Rust crate (3 days ago)
+- [whitecircle/halo](https://github.com/whitecircle/halo) - Halo is an open-source framework built by White Circle for training large language and multimodal models (4 days ago)
+- [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - An (experimental) CLI for the Gemini API (5 days ago)
 
 ---
 
