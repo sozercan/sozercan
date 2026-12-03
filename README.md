@@ -26,59 +26,59 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [sozercan/helio](https://github.com/sozercan/helio) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS (1 day ago)
-- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (2 days ago)
-- [czubaker/Specto](https://github.com/czubaker/Specto) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI. (3 days ago)
-- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (3 days ago)
-- [sozercan/ayna](https://github.com/sozercan/ayna) - 🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI (4 days ago)
-- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (5 days ago)
-- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (5 days ago)
-- [orka-agents/orka-workspace](https://github.com/orka-agents/orka-workspace) (6 days ago)
-- [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (6 days ago)
+- [sozercan/helio](https://github.com/sozercan/helio) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS (today)
+- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (today)
+- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) - 🧵 CLI tool for directly patching container images! (1 day ago)
+- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (3 days ago)
+- [czubaker/Specto](https://github.com/czubaker/Specto) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI. (4 days ago)
+- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (4 days ago)
+- [sozercan/ayna](https://github.com/sozercan/ayna) - 🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI (5 days ago)
+- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (6 days ago)
+- [orka-agents/orka-workspace](https://github.com/orka-agents/orka-workspace) (1 week ago)
+- [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (1 week ago)
 - [ai-runway/airunway](https://github.com/ai-runway/airunway) - ✈️ Kubernetes-native platform for deploying and managing AI inference across multiple providers (3 weeks ago)
-- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) - 🧵 CLI tool for directly patching container images! (3 weeks ago)
-- [orka-agents/orka-eval-fixtures](https://github.com/orka-agents/orka-eval-fixtures) (3 weeks ago)
+- [orka-agents/orka-eval-fixtures](https://github.com/orka-agents/orka-eval-fixtures) (4 weeks ago)
 - [sozercan/a365cli](https://github.com/sozercan/a365cli) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365 (4 weeks ago)
 - [sozercan/copacabana](https://github.com/sozercan/copacabana) - 🪡 In-cluster Copa patching controller prototype (4 weeks ago)
 
 #### 🔨 My recent Pull Requests
 
-- [fix: reuse the validated patch result when exporting an OCI layout](https://github.com/project-copacetic/copacetic/pull/1845) on [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) (today)
-- [fix: select a platform manifest by digest inside an OCI layout index](https://github.com/project-copacetic/copacetic/pull/1844) on [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) (today)
-- [fix: keep the Reddit sign-in in the Mac release build across launches](https://github.com/sozercan/helio/pull/113) on [sozercan/helio](https://github.com/sozercan/helio) (today)
-- [feat: add color themes, a theme gallery and a dark background setting](https://github.com/sozercan/helio/pull/111) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
-- [fix: show results when searching for subreddits while signed in with Reddit](https://github.com/sozercan/helio/pull/110) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
-- [fix: center lightbox controls under the media on iPhone Duo](https://github.com/sozercan/helio/pull/109) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
-- [fix(core): list unknown folders that sit beside a claimed one](https://github.com/sozercan/arin/pull/22) on [sozercan/arin](https://github.com/sozercan/arin) (2 days ago)
-- [feat(app): show disk usage as a tank fill meter in the menu bar](https://github.com/sozercan/arin/pull/21) on [sozercan/arin](https://github.com/sozercan/arin) (2 days ago)
-- [feat(app): add option to hide the Dock icon and run from the menu bar only](https://github.com/sozercan/arin/pull/20) on [sozercan/arin](https://github.com/sozercan/arin) (2 days ago)
-- [fix: show one stack in a Duo window that sits on one screen](https://github.com/sozercan/helio/pull/108) on [sozercan/helio](https://github.com/sozercan/helio) (2 days ago)
+- [fix(controller): keep scan findings with different sinks separate](https://github.com/orka-agents/orka/pull/1493) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
+- [docs(app-patching): document behavioral verification CI recipe and package policy escape hatches](https://github.com/sozercan/copacetic/pull/13) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (today)
+- [feat(langmgr): add differential load smoke probe and Go build-settings diff](https://github.com/sozercan/copacetic/pull/12) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (today)
+- [feat(patch): add --dry-run patch plan and --exclude-pkg/--pin-pkg policy flags](https://github.com/sozercan/copacetic/pull/11) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (today)
+- [feat(langmgr): add native metadata inventory diff and lockstep family expansion](https://github.com/sozercan/copacetic/pull/10) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (today)
+- [fix(langmgr): harden app-level patching scoping, verification, and VEX attribution](https://github.com/sozercan/copacetic/pull/9) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (today)
+- [fix: reuse the validated patch result when exporting an OCI layout](https://github.com/project-copacetic/copacetic/pull/1845) on [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) (1 day ago)
+- [fix: select a platform manifest by digest inside an OCI layout index](https://github.com/project-copacetic/copacetic/pull/1844) on [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) (1 day ago)
+- [fix: keep the Reddit sign-in in the Mac release build across launches](https://github.com/sozercan/helio/pull/113) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [feat: add color themes, a theme gallery and a dark background setting](https://github.com/sozercan/helio/pull/111) on [sozercan/helio](https://github.com/sozercan/helio) (2 days ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [czubaker/Specto](https://github.com/czubaker/Specto) ([1.2.0](https://github.com/czubaker/Specto/releases/tag/1.2.0), today) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI.
-- [sozercan/helio](https://github.com/sozercan/helio) ([v0.2.0](https://github.com/sozercan/helio/releases/tag/v0.2.0), 1 day ago) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS
-- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 3 days ago) - 📼 The missing YouTube and YouTube Music macOS app
+- [czubaker/Specto](https://github.com/czubaker/Specto) ([1.3.2](https://github.com/czubaker/Specto/releases/tag/1.3.2), today) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI.
+- [sozercan/helio](https://github.com/sozercan/helio) ([v0.2.0](https://github.com/sozercan/helio/releases/tag/v0.2.0), 2 days ago) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS
+- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 4 days ago) - 📼 The missing YouTube and YouTube Music macOS app
 - [orka-agents/orka](https://github.com/orka-agents/orka) ([v0.4.0](https://github.com/orka-agents/orka/releases/tag/v0.4.0), 1 week ago) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes
 - [sozercan/vekil](https://github.com/sozercan/vekil) ([v0.16.0](https://github.com/sozercan/vekil/releases/tag/v0.16.0), 1 week ago) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers
 - [sozercan/arin](https://github.com/sozercan/arin) ([v0.3.0](https://github.com/sozercan/arin/releases/tag/v0.3.0), 2 weeks ago) - 💾 Agentic disk cleaner for developer Macs
 - [sozercan/a365cli](https://github.com/sozercan/a365cli) ([v0.3.4](https://github.com/sozercan/a365cli/releases/tag/v0.3.4), 4 weeks ago) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365
 - [ai-runway/airunway](https://github.com/ai-runway/airunway) ([v0.8.0](https://github.com/ai-runway/airunway/releases/tag/v0.8.0), 2 months ago) - ✈️ Kubernetes-native platform for deploying and managing AI inference across multiple providers
-- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) ([v0.15.0](https://github.com/project-copacetic/copacetic/releases/tag/v0.15.0), 2 months ago) - 🧵 CLI tool for directly patching container images!
+- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) ([v0.15.0](https://github.com/project-copacetic/copacetic/releases/tag/v0.15.0), 3 months ago) - 🧵 CLI tool for directly patching container images!
 - [sozercan/ayna](https://github.com/sozercan/ayna) ([v0.4.0](https://github.com/sozercan/ayna/releases/tag/v0.4.0), 3 months ago) - 🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI
 
 #### ⭐ Recent Stars
 
-- [RyouDYFZ/RecognizeMe](https://github.com/RyouDYFZ/RecognizeMe) - Unlock your Mac with a glance👀 (1 day ago)
-- [anthropics/anthropic-cli](https://github.com/anthropics/anthropic-cli) - The CLI for the Claude API (1 day ago)
-- [paukraft/coop-for-t3code](https://github.com/paukraft/coop-for-t3code) - Peer-to-peer multiplayer for T3 Code (1 day ago)
-- [TsuyoshiUshio/pstack-ghcp](https://github.com/TsuyoshiUshio/pstack-ghcp) - GHCP optimized version of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses. (1 day ago)
-- [dsx-ai-factory/remediation-orchestrator](https://github.com/dsx-ai-factory/remediation-orchestrator) (1 day ago)
-- [southpolesteve/computerplease](https://github.com/southpolesteve/computerplease) (1 day ago)
-- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) (2 days ago)
-- [Devolutions/IronRDP](https://github.com/Devolutions/IronRDP) - Rust implementation of the Microsoft Remote Desktop Protocol (RDP) (2 days ago)
-- [0kzh/glisse](https://github.com/0kzh/glisse) - iOS 26 Liquid Glass for the web (2 days ago)
-- [alferdturing/recast-reel](https://github.com/alferdturing/recast-reel) (3 days ago)
+- [apple-aiml-research/ml-dStreamer](https://github.com/apple-aiml-research/ml-dStreamer) - DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR (today)
+- [laravel/go](https://github.com/laravel/go) - Laravel Go is a full-stack web framework for ambitious applications. (today)
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. (1 day ago)
+- [RyouDYFZ/RecognizeMe](https://github.com/RyouDYFZ/RecognizeMe) - Unlock your Mac with a glance👀 (2 days ago)
+- [anthropics/anthropic-cli](https://github.com/anthropics/anthropic-cli) - The CLI for the Claude API (2 days ago)
+- [paukraft/coop-for-t3code](https://github.com/paukraft/coop-for-t3code) - Peer-to-peer multiplayer for T3 Code (2 days ago)
+- [TsuyoshiUshio/pstack-ghcp](https://github.com/TsuyoshiUshio/pstack-ghcp) - GHCP optimized version of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses. (2 days ago)
+- [dsx-ai-factory/remediation-orchestrator](https://github.com/dsx-ai-factory/remediation-orchestrator) (2 days ago)
+- [southpolesteve/computerplease](https://github.com/southpolesteve/computerplease) (2 days ago)
+- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) (3 days ago)
 
 ---
 
