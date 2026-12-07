@@ -27,59 +27,57 @@
 #### 👷 Check out what I'm currently working on
 
 - [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (today)
-- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (today)
-- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (today)
-- [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
-- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (2 days ago)
-- [sozercan/helio](https://github.com/sozercan/helio) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS (2 days ago)
-- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) - 🧵 CLI tool for directly patching container images! (4 days ago)
+- [sozercan/helio](https://github.com/sozercan/helio) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS (today)
+- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (1 day ago)
+- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (1 day ago)
+- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (1 day ago)
+- [sozercan/kafes](https://github.com/sozercan/kafes) (2 days ago)
+- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) - 🧵 CLI tool for directly patching container images! (5 days ago)
 - [czubaker/Specto](https://github.com/czubaker/Specto) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI. (1 week ago)
 - [czubaker/Specto-iOS](https://github.com/czubaker/Specto-iOS) - Specto for iPhone, iPad and Apple Watch: a native app for YouTube and YouTube Music, built with Swift and SwiftUI. (1 week ago)
 - [sozercan/ayna](https://github.com/sozercan/ayna) - 🪞 Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI (1 week ago)
 - [orka-agents/orka-workspace](https://github.com/orka-agents/orka-workspace) (1 week ago)
 - [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (1 week ago)
 - [ai-runway/airunway](https://github.com/ai-runway/airunway) - ✈️ Kubernetes-native platform for deploying and managing AI inference across multiple providers (1 month ago)
-- [orka-agents/orka-eval-fixtures](https://github.com/orka-agents/orka-eval-fixtures) (1 month ago)
-- [sozercan/a365cli](https://github.com/sozercan/a365cli) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365 (1 month ago)
 
 #### 🔨 My recent Pull Requests
 
-- [test: prune flaky UI and low-signal unit tests and fix test timing bottlenecks](https://github.com/sozercan/kaset/pull/669) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [test: prune low-signal tests and parallelize slow suites](https://github.com/orka-agents/orka/pull/1540) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
-- [fix(proxy): forward Anthropic output_config.format to Chat response_format](https://github.com/sozercan/vekil/pull/496) on [sozercan/vekil](https://github.com/sozercan/vekil) (today)
-- [build(docker): optimize layer caching](https://github.com/orka-agents/orka/pull/1539) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
-- [test: enforce repository conventions mechanically](https://github.com/sozercan/a365cli/pull/61) on [sozercan/a365cli](https://github.com/sozercan/a365cli) (1 day ago)
-- [feat(proxy): add Copilot Fusion High and Max](https://github.com/sozercan/vekil/pull/494) on [sozercan/vekil](https://github.com/sozercan/vekil) (1 day ago)
-- [feat(go): support isolated private Go module dependencies in binary rebuilds](https://github.com/sozercan/copacetic/pull/19) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (1 day ago)
-- [docs(go): document --git-auth private repo patching and add multi-binary auth tests](https://github.com/sozercan/copacetic/pull/18) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (1 day ago)
-- [feat(go): wire --git-auth into Go binary rebuilds, VEX attribution, and CLI](https://github.com/sozercan/copacetic/pull/17) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (1 day ago)
-- [feat(patch): compose Git auth secret provider into patch and OCI export sessions](https://github.com/sozercan/copacetic/pull/16) on [sozercan/copacetic](https://github.com/sozercan/copacetic) (1 day ago)
+- [feat(security): add deterministic patch diff safety gate and reattack checks](https://github.com/orka-agents/orka/pull/1558) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
+- [feat(security): persist bounded operational notes in ThreatModel across scans](https://github.com/orka-agents/orka/pull/1557) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
+- [feat(security): add structured attack trace, counterevidence, and git-history check to validation](https://github.com/orka-agents/orka/pull/1556) on [orka-agents/orka](https://github.com/orka-agents/orka) (today)
+- [feat: add Apollo-inspired Liquid Glass chrome](https://github.com/sozercan/helio/pull/130) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [fix(chat): cancel tasks from cancel_task instead of deleting them](https://github.com/orka-agents/orka/pull/1553) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
+- [feat(ui): align music views with native macOS styling](https://github.com/sozercan/kaset/pull/671) on [sozercan/kaset](https://github.com/sozercan/kaset) (1 day ago)
+- [feat(security): validate patch deltas before workspace publication (ADR 0038)](https://github.com/orka-agents/orka/pull/1550) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
+- [feat(security): add trust hardening, commit-pair eval harness, and PoC/gate fixes](https://github.com/orka-agents/orka/pull/1549) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
+- [feat: add bulk APFS sizing, FSEvents cache, offline merge detection, parallel removal, growth forecast, and least-regret planner](https://github.com/sozercan/arin/pull/24) on [sozercan/arin](https://github.com/sozercan/arin) (1 day ago)
+- [fix(acp): prevent post-success auxiliary model 403s from failing prompts](https://github.com/orka-agents/orka/pull/1548) on [orka-agents/orka](https://github.com/orka-agents/orka) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [czubaker/Specto](https://github.com/czubaker/Specto) ([1.6.0](https://github.com/czubaker/Specto/releases/tag/1.6.0), 1 day ago) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI.
-- [czubaker/Specto-iOS](https://github.com/czubaker/Specto-iOS) ([v0.1.0](https://github.com/czubaker/Specto-iOS/releases/tag/v0.1.0), 2 days ago) - Specto for iPhone, iPad and Apple Watch: a native app for YouTube and YouTube Music, built with Swift and SwiftUI.
-- [sozercan/helio](https://github.com/sozercan/helio) ([v0.2.0](https://github.com/sozercan/helio/releases/tag/v0.2.0), 5 days ago) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS
+- [czubaker/Specto-iOS](https://github.com/czubaker/Specto-iOS) ([v0.1.1](https://github.com/czubaker/Specto-iOS/releases/tag/v0.1.1), 1 day ago) - Specto for iPhone, iPad and Apple Watch: a native app for YouTube and YouTube Music, built with Swift and SwiftUI.
+- [czubaker/Specto](https://github.com/czubaker/Specto) ([1.6.0](https://github.com/czubaker/Specto/releases/tag/1.6.0), 2 days ago) - A native macOS app for YouTube and YouTube Music, built with Swift and SwiftUI.
+- [sozercan/helio](https://github.com/sozercan/helio) ([v0.2.0](https://github.com/sozercan/helio/releases/tag/v0.2.0), 6 days ago) - 👽 A beautiful and native Reddit client for iOS, iPadOS and macOS
 - [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 1 week ago) - 📼 The missing YouTube and YouTube Music macOS app
 - [orka-agents/orka](https://github.com/orka-agents/orka) ([v0.4.0](https://github.com/orka-agents/orka/releases/tag/v0.4.0), 1 week ago) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes
 - [sozercan/vekil](https://github.com/sozercan/vekil) ([v0.16.0](https://github.com/sozercan/vekil/releases/tag/v0.16.0), 1 week ago) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers
-- [sozercan/arin](https://github.com/sozercan/arin) ([v0.3.0](https://github.com/sozercan/arin/releases/tag/v0.3.0), 2 weeks ago) - 💾 Agentic disk cleaner for developer Macs
+- [sozercan/arin](https://github.com/sozercan/arin) ([v0.3.0](https://github.com/sozercan/arin/releases/tag/v0.3.0), 3 weeks ago) - 💾 Agentic disk cleaner for developer Macs
 - [sozercan/a365cli](https://github.com/sozercan/a365cli) ([v0.3.4](https://github.com/sozercan/a365cli/releases/tag/v0.3.4), 1 month ago) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365
 - [ai-runway/airunway](https://github.com/ai-runway/airunway) ([v0.8.0](https://github.com/ai-runway/airunway/releases/tag/v0.8.0), 2 months ago) - ✈️ Kubernetes-native platform for deploying and managing AI inference across multiple providers
 - [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) ([v0.15.0](https://github.com/project-copacetic/copacetic/releases/tag/v0.15.0), 3 months ago) - 🧵 CLI tool for directly patching container images!
 
 #### ⭐ Recent Stars
 
-- [TuringSoftware/Marionette](https://github.com/TuringSoftware/Marionette) - VNC and screen sharing for iOS (today)
-- [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel) - emulation to run macOS 26.6 in WASM (2 days ago)
-- [AkihiroSuda/gh-securityx](https://github.com/AkihiroSuda/gh-securityx) - CLI for GitHub Security Advisories (2 days ago)
-- [eunomia-bpf/ebpfos](https://github.com/eunomia-bpf/ebpfos) - Compile Linux into eBPF and make it a dynamically composable operating system (2 days ago)
-- [Serubin/WallSpan](https://github.com/Serubin/WallSpan) - Span one wallpaper across multiple displays with bezel compensation, and cycle a folder on an interval. macOS. (2 days ago)
-- [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions. (2 days ago)
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) - Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran. (2 days ago)
-- [apple-aiml-research/ml-dStreamer](https://github.com/apple-aiml-research/ml-dStreamer) - DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR (3 days ago)
-- [laravel/go](https://github.com/laravel/go) - Laravel Go is a full-stack web framework for ambitious applications. (3 days ago)
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) - Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. (4 days ago)
+- [cloudflare/workerd](https://github.com/cloudflare/workerd) - The JavaScript / Wasm runtime that powers Cloudflare Workers (1 day ago)
+- [ibelick/skills](https://github.com/ibelick/skills) - Making things with agents. (1 day ago)
+- [anomalyco/deadbolt](https://github.com/anomalyco/deadbolt) (1 day ago)
+- [osmates/osmates](https://github.com/osmates/osmates) - Run Windows, Linux and macOS virtual machines on your Mac. Let an AI agent drive them. (1 day ago)
+- [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) - Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics. (1 day ago)
+- [TuringSoftware/Marionette](https://github.com/TuringSoftware/Marionette) - VNC and screen sharing for iOS (1 day ago)
+- [lucasgelfond/xnu-metal-unkernel](https://github.com/lucasgelfond/xnu-metal-unkernel) - emulation to run macOS 26.6 in WASM (3 days ago)
+- [AkihiroSuda/gh-securityx](https://github.com/AkihiroSuda/gh-securityx) - CLI for GitHub Security Advisories (3 days ago)
+- [eunomia-bpf/ebpfos](https://github.com/eunomia-bpf/ebpfos) - Compile Linux into eBPF and make it a dynamically composable operating system (3 days ago)
+- [Serubin/WallSpan](https://github.com/Serubin/WallSpan) - Span one wallpaper across multiple displays with bezel compensation, and cycle a folder on an interval. macOS. (3 days ago)
 
 ---
 
