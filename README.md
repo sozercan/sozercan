@@ -26,55 +26,45 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [sozercan/kafes](https://github.com/sozercan/kafes) - 😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp (today)
-- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (today)
-- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (1 day ago)
-- [sozercan/helio](https://github.com/sozercan/helio) - 🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS (3 days ago)
-- [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (5 days ago)
-- [sozercan/a365cli](https://github.com/sozercan/a365cli) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365 (6 days ago)
-- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (6 days ago)
-- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) - 🧵 CLI tool for directly patching container images! (1 week ago)
-- [4mb9jkgkjj-design/Yt](https://github.com/4mb9jkgkjj-design/Yt) (1 week ago)
-- [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (1 week ago)
 
 #### 🔨 My recent Pull Requests
 
-- [perf: accelerate scans with pooled tree walking and size reuse](https://github.com/sozercan/arin/pull/26) on [sozercan/arin](https://github.com/sozercan/arin) (today)
-- [ci: publish a release when a version tag is pushed](https://github.com/sozercan/kafes/pull/33) on [sozercan/kafes](https://github.com/sozercan/kafes) (today)
-- [feat(app): find installed Windows apps by name in the Start menu](https://github.com/sozercan/kafes/pull/32) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
-- [perf(player): stop long queues and playlists from blocking the UI](https://github.com/sozercan/kaset/pull/719) on [sozercan/kaset](https://github.com/sozercan/kaset) (1 day ago)
-- [perf: speed up sessions and shrink Dock apps](https://github.com/sozercan/kafes/pull/31) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
-- [chore(autoreview): default Claude reviews to Opus 5.6](https://github.com/sozercan/skills/pull/19) on [sozercan/skills](https://github.com/sozercan/skills) (1 day ago)
-- [chore: use the shared autoreview skill instead of a vendored copy](https://github.com/sozercan/helio/pull/154) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
-- [perf(proxy): cut large-request overhead and run proxy tests in parallel](https://github.com/sozercan/vekil/pull/518) on [sozercan/vekil](https://github.com/sozercan/vekil) (1 day ago)
-- [feat(app): add Shortcuts actions](https://github.com/sozercan/kafes/pull/30) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
-- [feat(app): give a Windows app a Space of its own](https://github.com/sozercan/kafes/pull/29) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
+- [perf: stop rebuilding ad blocker rules at every launch](https://github.com/sozercan/helio/pull/158) on [sozercan/helio](https://github.com/sozercan/helio) (today)
+- [fix(miniplayer): stop crash when opening the mini player](https://github.com/sozercan/kaset/pull/726) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
+- [feat: pair a Mac from a script on the PC](https://github.com/sozercan/kafes/pull/46) on [sozercan/kafes](https://github.com/sozercan/kafes) (today)
+- [perf(controller): use less memory, CPU and registry traffic in large clusters](https://github.com/sozercan/copacabana/pull/9) on [sozercan/copacabana](https://github.com/sozercan/copacabana) (today)
+- [perf(controller): stop rollouts and registry checks from waiting on each other](https://github.com/sozercan/copacabana/pull/8) on [sozercan/copacabana](https://github.com/sozercan/copacabana) (today)
+- [feat: install the Mac app with Homebrew](https://github.com/sozercan/helio/pull/157) on [sozercan/helio](https://github.com/sozercan/helio) (today)
+- [docs: say that everything runs in the cluster, and private images are skipped](https://github.com/sozercan/copacabana/pull/7) on [sozercan/copacabana](https://github.com/sozercan/copacabana) (1 day ago)
+- [fix(ci): publish the Mac app again when a release is tagged](https://github.com/sozercan/helio/pull/156) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [chore(autoreview): sync upstream f81a09e](https://github.com/sozercan/skills/pull/20) on [sozercan/skills](https://github.com/sozercan/skills) (1 day ago)
+- [refactor: declare commands instead of writing them out](https://github.com/sozercan/a365cli/pull/72) on [sozercan/a365cli](https://github.com/sozercan/a365cli) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
 
-- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) ([v0.16.0](https://github.com/project-copacetic/copacetic/releases/tag/v0.16.0), 6 days ago) - 🧵 CLI tool for directly patching container images!
-- [sozercan/vekil](https://github.com/sozercan/vekil) ([v0.17.1](https://github.com/sozercan/vekil/releases/tag/v0.17.1), 6 days ago) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers
+- [sozercan/helio](https://github.com/sozercan/helio) ([v0.3.0](https://github.com/sozercan/helio/releases/tag/v0.3.0), today) - 🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS
+- [sozercan/kafes](https://github.com/sozercan/kafes) ([v0.1.0](https://github.com/sozercan/kafes/releases/tag/v0.1.0), 1 day ago) - 😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp
+- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.16.1](https://github.com/sozercan/kaset/releases/tag/v0.16.1), 1 day ago) - 📼 The missing YouTube and YouTube Music macOS app
+- [sozercan/arin](https://github.com/sozercan/arin) ([v0.4.0](https://github.com/sozercan/arin/releases/tag/v0.4.0), 1 day ago) - 💾 Agentic disk cleaner for developer Macs
+- [project-copacetic/copacetic](https://github.com/project-copacetic/copacetic) ([v0.16.0](https://github.com/project-copacetic/copacetic/releases/tag/v0.16.0), 1 week ago) - 🧵 CLI tool for directly patching container images!
+- [sozercan/vekil](https://github.com/sozercan/vekil) ([v0.17.1](https://github.com/sozercan/vekil/releases/tag/v0.17.1), 1 week ago) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers
 - [sozercan/a365cli](https://github.com/sozercan/a365cli) ([v0.4.0](https://github.com/sozercan/a365cli/releases/tag/v0.4.0), 1 week ago) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365
 - [open-policy-agent/gatekeeper](https://github.com/open-policy-agent/gatekeeper) ([v3.24.0](https://github.com/open-policy-agent/gatekeeper/releases/tag/v3.24.0), 2 weeks ago) - 🐊 Policy Controller for Kubernetes
-- [sozercan/helio](https://github.com/sozercan/helio) ([v0.2.0](https://github.com/sozercan/helio/releases/tag/v0.2.0), 3 weeks ago) - 🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS
-- [sozercan/kaset](https://github.com/sozercan/kaset) ([v0.15.0](https://github.com/sozercan/kaset/releases/tag/v0.15.0), 3 weeks ago) - 📼 The missing YouTube and YouTube Music macOS app
 - [orka-agents/orka](https://github.com/orka-agents/orka) ([v0.4.0](https://github.com/orka-agents/orka/releases/tag/v0.4.0), 4 weeks ago) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes
-- [sozercan/arin](https://github.com/sozercan/arin) ([v0.3.0](https://github.com/sozercan/arin/releases/tag/v0.3.0), 1 month ago) - 💾 Agentic disk cleaner for developer Macs
 - [open-policy-agent/frameworks](https://github.com/open-policy-agent/frameworks) ([v0.20.0](https://github.com/open-policy-agent/frameworks/releases/tag/v0.20.0), 9 months ago)
-- [sozercan/gatekeeper](https://github.com/sozercan/gatekeeper) ([v4.0.0](https://github.com/sozercan/gatekeeper/releases/tag/v4.0.0), 2 years ago) - Gatekeeper - Policy Controller for Kubernetes
 
 #### ⭐ Recent Stars
 
-- [sai2fast/zword](https://github.com/sai2fast/zword) - The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (3 days ago)
-- [Mstormer/FFWD](https://github.com/Mstormer/FFWD) - Fast video player for macOS: frame-exact seeking, smooth speed changes, and nearly any video or sound file (3 days ago)
-- [ScoopInstaller/Scoop](https://github.com/ScoopInstaller/Scoop) - A command-line installer for Windows. (5 days ago)
-- [anthropics/rattle](https://github.com/anthropics/rattle) (5 days ago)
-- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (6 days ago)
-- [notef-neighbor/musedive-iphone](https://github.com/notef-neighbor/musedive-iphone) - SkyDive for iPhone — Let Muse control your iPhone by voice. Now free on the App Store! (6 days ago)
-- [insidegui/macOS27RunningInBackground](https://github.com/insidegui/macOS27RunningInBackground) - Why the Dock says “Running in Background” after Quit (6 days ago)
-- [boxd-sh/virtax](https://github.com/boxd-sh/virtax) - Fast microVMs with orchestration, storage and networking under one API. (6 days ago)
-- [PallavAg/skydive-mac-cli](https://github.com/PallavAg/skydive-mac-cli) - Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill. (6 days ago)
-- [MichaelYuhe/Dispa](https://github.com/MichaelYuhe/Dispa) (6 days ago)
+- [ehmo/imsg](https://github.com/ehmo/imsg) - Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency) (1 day ago)
+- [Cosmo/pectin](https://github.com/Cosmo/pectin) - Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. (1 day ago)
+- [sai2fast/zword](https://github.com/sai2fast/zword) - The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (4 days ago)
+- [Mstormer/FFWD](https://github.com/Mstormer/FFWD) - Fast video player for macOS: frame-exact seeking, smooth speed changes, and nearly any video or sound file (4 days ago)
+- [ScoopInstaller/Scoop](https://github.com/ScoopInstaller/Scoop) - A command-line installer for Windows. (6 days ago)
+- [anthropics/rattle](https://github.com/anthropics/rattle) (6 days ago)
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 week ago)
+- [notef-neighbor/musedive-iphone](https://github.com/notef-neighbor/musedive-iphone) - SkyDive for iPhone — Let Muse control your iPhone by voice. Now free on the App Store! (1 week ago)
+- [insidegui/macOS27RunningInBackground](https://github.com/insidegui/macOS27RunningInBackground) - Why the Dock says “Running in Background” after Quit (1 week ago)
+- [boxd-sh/virtax](https://github.com/boxd-sh/virtax) - Fast microVMs with orchestration, storage and networking under one API. (1 week ago)
 
 ---
 
