@@ -27,28 +27,28 @@
 #### 👷 Check out what I'm currently working on
 
 - [sozercan/helio](https://github.com/sozercan/helio) - 🌞 A beautiful and native Reddit client for iOS, iPadOS and macOS (today)
-- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (today)
-- [sozercan/kafes](https://github.com/sozercan/kafes) - 😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp (1 day ago)
-- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (1 day ago)
-- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (1 day ago)
-- [sozercan/a365cli](https://github.com/sozercan/a365cli) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365 (2 days ago)
-- [open-policy-agent/frameworks](https://github.com/open-policy-agent/frameworks) (3 days ago)
+- [sozercan/kafes](https://github.com/sozercan/kafes) - 😶‍🌫️ Windows apps as native Mac windows, via RDP RemoteApp (today)
+- [sozercan/kaset](https://github.com/sozercan/kaset) - 📼 The missing YouTube and YouTube Music macOS app (1 day ago)
+- [sozercan/vekil](https://github.com/sozercan/vekil) - 🧑‍💼 AI gateway exposing Anthropic, Gemini, and OpenAI-compatible APIs, backed by GitHub Copilot, OpenAI Codex, Microsoft Foundry, and compatible model servers (2 days ago)
+- [orka-agents/orka](https://github.com/orka-agents/orka) - 🐋 Cloud and AI-native multi-agent orchestration platform for Kubernetes (2 days ago)
+- [sozercan/a365cli](https://github.com/sozercan/a365cli) - 🕵 Standalone CLI for Microsoft 365 services via Agent 365 (3 days ago)
+- [open-policy-agent/frameworks](https://github.com/open-policy-agent/frameworks) (4 days ago)
 - [sozercan/copacabana](https://github.com/sozercan/copacabana) - 🪡 In-cluster Copa patching controller prototype (1 week ago)
 - [sozercan/skills](https://github.com/sozercan/skills) - 👨‍🏫 Personal collection of agent skills (1 week ago)
 - [sozercan/arin](https://github.com/sozercan/arin) - 💾 Agentic disk cleaner for developer Macs (1 week ago)
 
 #### 🔨 My recent Pull Requests
 
-- [feat(scrobbling): add ListenBrainz support](https://github.com/sozercan/kaset/pull/766) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
-- [perf(egfx): take AVC420 pictures to RemoteApp windows with fewer copies](https://github.com/sozercan/IronRDP/pull/71) on [sozercan/IronRDP](https://github.com/sozercan/IronRDP) (today)
-- [fix: reload a feed or post when the connection returns](https://github.com/sozercan/helio/pull/200) on [sozercan/helio](https://github.com/sozercan/helio) (today)
-- [fix: show the error sooner when Reddit never answers](https://github.com/sozercan/helio/pull/199) on [sozercan/helio](https://github.com/sozercan/helio) (today)
-- [perf: scroll RemoteApp windows with fewer copies and keep the session going behind the Start menu](https://github.com/sozercan/kafes/pull/113) on [sozercan/kafes](https://github.com/sozercan/kafes) (today)
-- [feat: show photos without dark gradients in the fullscreen viewer](https://github.com/sozercan/helio/pull/198) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
-- [fix(ios): switch from pointing to two-finger scrolling on the trackpad](https://github.com/sozercan/kafes/pull/112) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
-- [feat: use both iPhone Duo panes for browsing, reading and composing](https://github.com/sozercan/helio/pull/197) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
-- [feat(ios): adapt Windows workspaces and controls to iPhone Duo postures](https://github.com/sozercan/kafes/pull/111) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
-- [feat: improve saved PCs, app launching and accessibility on Mac and iOS](https://github.com/sozercan/kafes/pull/110) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
+- [perf: show the full desktop like a window](https://github.com/sozercan/kafes/pull/118) on [sozercan/kafes](https://github.com/sozercan/kafes) (today)
+- [perf: pause feed videos behind the fullscreen viewer](https://github.com/sozercan/helio/pull/206) on [sozercan/helio](https://github.com/sozercan/helio) (today)
+- [feat: refine playlist actions, AirPlay volume, fullscreen controls and Shorts visibility](https://github.com/sozercan/kaset/pull/771) on [sozercan/kaset](https://github.com/sozercan/kaset) (today)
+- [feat: group feed scores with the vote arrows](https://github.com/sozercan/helio/pull/205) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [perf(egfx): let clients take the desktop as a window](https://github.com/sozercan/IronRDP/pull/74) on [sozercan/IronRDP](https://github.com/sozercan/IronRDP) (1 day ago)
+- [perf: download less of the videos you scroll past](https://github.com/sozercan/helio/pull/204) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [perf: stop hidden GIFs from animating and using CPU](https://github.com/sozercan/helio/pull/203) on [sozercan/helio](https://github.com/sozercan/helio) (1 day ago)
+- [fix(egfx): show windows that Windows sends at half the resolution](https://github.com/sozercan/IronRDP/pull/73) on [sozercan/IronRDP](https://github.com/sozercan/IronRDP) (1 day ago)
+- [perf: show Windows apps and desktops without a shadow](https://github.com/sozercan/kafes/pull/117) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
+- [perf: paint H.264 pictures with the GPU](https://github.com/sozercan/kafes/pull/116) on [sozercan/kafes](https://github.com/sozercan/kafes) (1 day ago)
 
 #### 🚀 Latest releases I've contributed to
 
@@ -63,16 +63,16 @@
 
 #### ⭐ Recent Stars
 
-- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA) (1 day ago)
-- [youcci/Tabphone](https://github.com/youcci/Tabphone) - Run iOS user space in a desktop browser with WebAssembly, WebGPU, Carryseed and unkernel. (1 day ago)
-- [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - A native keyboard launcher for macOS, Windows, and Linux, written in Blood. (2 days ago)
-- [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful. (6 days ago)
-- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) (6 days ago)
+- [BrandonLee28/castfiretv-receiver](https://github.com/BrandonLee28/castfiretv-receiver) - Mirror your Mac to a compatible Fire TV using native AirPlay controls (1 day ago)
+- [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) - First open-source AirPlay receiver implementation for Android with mirroring, video and audio support (1 day ago)
+- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA) (2 days ago)
+- [youcci/Tabphone](https://github.com/youcci/Tabphone) - Run iOS user space in a desktop browser with WebAssembly, WebGPU, Carryseed and unkernel. (2 days ago)
+- [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - A native keyboard launcher for macOS, Windows, and Linux, written in Blood. (3 days ago)
+- [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful. (1 week ago)
+- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) (1 week ago)
 - [cyriltovena/leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches. (1 week ago)
 - [ehmo/imsg](https://github.com/ehmo/imsg) - Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency) (1 week ago)
 - [Cosmo/pectin](https://github.com/Cosmo/pectin) - Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration. (1 week ago)
-- [sai2fast/zword](https://github.com/sai2fast/zword) - The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. (1 week ago)
-- [Mstormer/FFWD](https://github.com/Mstormer/FFWD) - Fast video player for macOS: frame-exact seeking, smooth speed changes, and nearly any video or sound file (1 week ago)
 
 ---
 
